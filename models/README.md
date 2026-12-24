@@ -163,6 +163,3 @@ Principle: Every model output is a proposal. Edencore validates. Your code decid
  
 "Every Seed has a purpose. Every model has a guardrail." 🌱🛡️
  
- 
- 
-Shall I now create a companion file with direct Hugging Face download links for each category you're interested in? Just say which section or 🚦 and I'll build it! 😊

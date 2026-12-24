@@ -4,7 +4,7 @@ Here we go — 100 categories, organised clearly, with a short description and a
  
  
  
-📖 Seed-Library — 100 AI Model Types
+# 📖 Seed-Library — 100 AI Model Types
  
 A comprehensive reference of small, specialised, local‑friendly AI model categories — all under the Edencore governance framework.
  
@@ -12,7 +12,7 @@ Principle: Every model output is a proposal. Edencore validates. Your code decid
  
  
  
-🗣️ SECTION 1 — Text, Conversation & Content (1–20)
+# 🗣️ SECTION 1 — Text, Conversation & Content (1–20)
  
 # Category What it does Recommended Tiny/Local-Friendly Models 
 1 General Chat SLM Natural conversation, questions, help Qwen2-0.5B-Instruct, SmolLM-1.7B, Phi-3-mini-4K-Instruct 
@@ -38,7 +38,7 @@ Principle: Every model output is a proposal. Edencore validates. Your code decid
  
  
  
-🧑‍💻 SECTION 2 — Coding, Development & Technical (21–40)
+# 🧑‍💻 SECTION 2 — Coding, Development & Technical (21–40)
  
 # Category What it does Recommended Tiny/Local-Friendly Models 
 21 General Code Generation Write code from natural language DeepSeek-Coder-1.3B-Code, StarCoder2-3B 
@@ -64,7 +64,7 @@ Principle: Every model output is a proposal. Edencore validates. Your code decid
  
  
  
-🎮 SECTION 3 — Gaming, NPCs & World Building (41–60)
+# 🎮 SECTION 3 — Gaming, NPCs & World Building (41–60)
  
 # Category What it does Recommended Tiny/Local-Friendly Models 
 41 NPC Dialogue Character speech & responses TinyLlama-1.1B-Chat, Qwen2-0.5B-Instruct 
@@ -90,7 +90,7 @@ Principle: Every model output is a proposal. Edencore validates. Your code decid
  
  
  
-🖼️ SECTION 4 — Interface, Control & Structure (61–75)
+# 🖼️ SECTION 4 — Interface, Control & Structure (61–75)
  
 # Category What it does Recommended Tiny/Local-Friendly Models 
 61 Structured JSON Output Clean machine-readable responses FunctionGemma-270M, Llama-3.2-1B-Instruct 
@@ -111,7 +111,7 @@ Principle: Every model output is a proposal. Edencore validates. Your code decid
  
  
  
-🔍 SECTION 5 — Understanding, Search & Memory (76–85)
+# 🔍 SECTION 5 — Understanding, Search & Memory (76–85)
  
 # Category What it does Recommended Tiny/Local-Friendly Models 
 76 Text Embeddings Words → searchable numerical vectors BGE-small-en-v1.5, all-MiniLM-L6-v2, Snowflake-Arctic-Embed 
@@ -127,7 +127,7 @@ Principle: Every model output is a proposal. Edencore validates. Your code decid
  
  
  
-🌍 SECTION 6 — Language, Accessibility & Utility (86–94)
+# 🌍 SECTION 6 — Language, Accessibility & Utility (86–94)
  
 # Category What it does Recommended Tiny/Local-Friendly Models 
 86 Offline Translation Translate between languages locally Opus-MT (Helsinki-NLP), NLLB-200-300M 
@@ -142,7 +142,7 @@ Principle: Every model output is a proposal. Edencore validates. Your code decid
  
  
  
-🛡️ SECTION 7 — Safety, Governance & Edencore Core (95–100)
+# 🛡️ SECTION 7 — Safety, Governance & Edencore Core (95–100)
  
 # Category What it does Recommended Tiny/Local-Friendly Models 
 95 Input Safety Filter Block harmful/inappropriate prompts Llama-Guard-2-8B (Q4), DistilBERT-toxic-comments 
@@ -154,7 +154,7 @@ Principle: Every model output is a proposal. Edencore validates. Your code decid
  
  
  
-📝 Notes
+# 📝 Notes
  
 - GGUF = the efficient file format that makes most of these runnable on everyday devices
 - Quantisation = 4-bit / Q4_K_M versions = best balance of size vs quality for Matepad

@@ -1,4 +1,4 @@
-🌱 Seed-Library — 100 Model Types Reference
+# 🌱 Seed-Library — 100 Model Types Reference
  
 Here we go — 100 categories, organised clearly, with a short description and at least one recommended lightweight model for each. Copy this into a file called  MODELS.md  in your repo! 😊
  
